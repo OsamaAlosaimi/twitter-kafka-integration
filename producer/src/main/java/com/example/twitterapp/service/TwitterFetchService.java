@@ -9,7 +9,7 @@ import java.util.concurrent.CompletableFuture;
 @Service
 public class TwitterFetchService {
 
-    private final String RAPIDAPI_KEY = "7d5bd010b2msh45ab992346ea8c4p178e3djsn0b333010c1ed";
+    private final String RAPIDAPI_KEY = System.getenv("RAPIDAPI_KEY");
     private final String RAPIDAPI_HOST = "twitter241.p.rapidapi.com";
 
     public String fetchTweetById(String tweetId) {
